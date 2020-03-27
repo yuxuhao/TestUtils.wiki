@@ -1,0 +1,12 @@
+1.  project 下build.gradle添加
+
+    allprojects {
+		repositories {
+			...
+			maven { url 'https://jitpack.io' }
+		}
+	}
+
+2.app 下build.gradle 添加
+
+    implementation 'com.github.yuxuhao:TestUtils:v1.0'
